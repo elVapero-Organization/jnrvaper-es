@@ -159,9 +159,9 @@ window.addEventListener('resize', () => {
 // ===================================
 // CONSOLE MESSAGE
 // ===================================
-//footer togle
-const city = document.getElementById("city");
-const cont = document.querySelectorAll(".foot-cont-three a");
+ //footer togle
+ const city = document.getElementById("city");
+ const cont = document.querySelectorAll(".foot-cont-three span");
 
 city.addEventListener("click", toggleCont);
 function toggleCont() {
