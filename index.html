@@ -10,7 +10,7 @@
   <meta name="keywords" content="JNR vaper, JNR vapers desechables, JNR 120K, JNR 110K, vapers desechables España, cigarrillos electrónicos desechables">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="stylesheet" href="style.css">
-  <!-- GEO-friendly structured data based only on content visible on this page -->
+  <!-- JSON-LD structured data for SEO/GEO, WebPage ItemList, CollectionPage and FAQ without Product or price markup. -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -20,9 +20,17 @@
           "@id": "https://jnrvaper.es/#organization",
           "name": "JNRVaper.es",
           "url": "https://jnrvaper.es/",
-          "logo": "https://jnrvaper.es/favicon-96x96.png",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://jnrvaper.es/images/logo.png"
+          },
           "image": "https://jnrvaper.es/favicon-96x96.png",
-          "description": "Página satélite para comparar JNR vapers desechables en España para usuarios adultos."
+          "description": "Página satélite para comparar JNR vapers desechables en España para usuarios adultos.",
+          "areaServed": {
+            "@type": "Country",
+            "name": "España"
+          },
+          "availableLanguage": "es-ES"
         },
         {
           "@type": "WebSite",
@@ -30,6 +38,11 @@
           "url": "https://jnrvaper.es/",
           "name": "JNRVaper.es",
           "inLanguage": "es-ES",
+          "areaServed": {
+            "@type": "Country",
+            "name": "España"
+          },
+          "availableLanguage": "es-ES",
           "publisher": {
             "@id": "https://jnrvaper.es/#organization"
           }
@@ -41,7 +54,13 @@
             {
               "@type": "ListItem",
               "position": 1,
-              "name": "Página principal",
+              "name": "Inicio",
+              "item": "https://jnrvaper.es/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "JNR",
               "item": "https://jnrvaper.es/"
             }
           ]
@@ -52,6 +71,15 @@
           "url": "https://jnrvaper.es/",
           "name": "JNR Vapers Desechables en España | JNRVaper.es",
           "description": "Compara JNR vapers desechables en España para usuarios adultos. Revisa modelos JNR 10K, 16K, 18K, 22K, 25K, 28K, 40K, 48K, 50K, 55K, 110K y 120K, con acceso a fichas de producto en elVapero.es para comprar online.",
+          "areaServed": {
+            "@type": "Country",
+            "name": "España"
+          },
+          "availableLanguage": "es-ES",
+          "about": {
+            "@type": "Brand",
+            "name": "JNR"
+          },
           "isPartOf": {
             "@id": "https://jnrvaper.es/#website"
           },
@@ -83,120 +111,240 @@
               "@type": "ListItem",
               "position": 1,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-quads-120k-caladas-120000#webpage",
                 "name": "JNR Quads 120K vaper desechable 120000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-quads-120k-caladas-120000",
-                "image": "https://jnrvaper.es/images/products/JNR-Quads-4-en-1-120K-Vaper-Desechable-Cigarrillo-Electronico-120000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Quads-4-en-1-120K-Vaper-Desechable-Cigarrillo-Electronico-120000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 2,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-triple-110k-caladas-110000#webpage",
                 "name": "JNR Triple 110K vaper desechable 110000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-triple-110k-caladas-110000",
-                "image": "https://jnrvaper.es/images/products/JNR-Triple-3-en-1-110K-Vaper-Desechable-Cigarrillo-Electronico-110000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Triple-3-en-1-110K-Vaper-Desechable-Cigarrillo-Electronico-110000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 3,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-ragegorilla-55k-caladas-55000#webpage",
                 "name": "JNR RageGorilla 55K vaper desechable 55000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-ragegorilla-55k-caladas-55000",
-                "image": "https://jnrvaper.es/images/products/JNR-RageGorilla-55K-Vaper-Desechable-Cigarrillo-Electronico-55000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-RageGorilla-55K-Vaper-Desechable-Cigarrillo-Electronico-55000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 4,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-mega-box-pro-50k-caladas-50000#webpage",
                 "name": "JNR Mega Box Pro 50K vaper desechable 50000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-mega-box-pro-50k-caladas-50000",
-                "image": "https://jnrvaper.es/images/products/JNR-Mega-Box-Pro-50K-Vaper-Desechable-Cigarrillo-Electronico-50000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Mega-Box-Pro-50K-Vaper-Desechable-Cigarrillo-Electronico-50000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 5,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-mega-box-25k-caladas-25000#webpage",
                 "name": "JNR Mega Box 25K vaper desechable 25000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-mega-box-25k-caladas-25000",
-                "image": "https://jnrvaper.es/images/products/JNR-Mega-Box-25K-Vaper-Desechable-Cigarrillo-Electronico-25000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Mega-Box-25K-Vaper-Desechable-Cigarrillo-Electronico-25000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 6,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-leopard-40k-caladas-40000#webpage",
                 "name": "JNR Leopard 40K vaper desechable 40000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-leopard-40k-caladas-40000",
-                "image": "https://jnrvaper.es/images/products/JNR-Leopard-40K-Vaper-Desechable-Cigarrillo-Electronico-40000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Leopard-40K-Vaper-Desechable-Cigarrillo-Electronico-40000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 7,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-falcon-bar-48k-caladas-48000#webpage",
                 "name": "JNR Falcon Bar 48K vaper desechable 48000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-falcon-bar-48k-caladas-48000",
-                "image": "https://jnrvaper.es/images/products/JNR-Falcon-Bar-48K-Vaper-Desechable-Cigarrillo-Electronico-48000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Falcon-Bar-48K-Vaper-Desechable-Cigarrillo-Electronico-48000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 8,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-falcon-pro-28k-caladas-28000#webpage",
                 "name": "JNR Falcon Pro 28K vaper desechable 28000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-falcon-pro-28k-caladas-28000",
-                "image": "https://jnrvaper.es/images/products/JNR-Falcon-Pro-28K-Vaper-Desechable-Cigarrillo-Electronico-28000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Falcon-Pro-28K-Vaper-Desechable-Cigarrillo-Electronico-28000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 9,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-alien-10k-caladas-10000#webpage",
                 "name": "JNR Alien 10K vaper desechable 10000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-alien-10k-caladas-10000",
-                "image": "https://jnrvaper.es/images/products/JNR-Alien-10K-Vaper-Desechable-Cigarrillo-Electronico-10000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Alien-10K-Vaper-Desechable-Cigarrillo-Electronico-10000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 10,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-falcon-16k-caladas-16000#webpage",
                 "name": "JNR Falcon 16K vaper desechable 16000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-falcon-16k-caladas-16000",
-                "image": "https://jnrvaper.es/images/products/JNR-Falcon-16K-Vaper-Desechable-Cigarrillo-Electronico-16000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Falcon-16K-Vaper-Desechable-Cigarrillo-Electronico-16000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 11,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-falcon-x-18k-caladas-18000#webpage",
                 "name": "JNR Falcon X 18K vaper desechable 18000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-falcon-x-18k-caladas-18000",
-                "image": "https://jnrvaper.es/images/products/JNR-Falcon-X-18K-Vaper-Desechable-Cigarrillo-Electronico-18000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Falcon-X-18K-Vaper-Desechable-Cigarrillo-Electronico-18000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             },
             {
               "@type": "ListItem",
               "position": 12,
               "item": {
-                "@type": "Thing",
+                "@type": "WebPage",
+                "@id": "https://elvapero.es/products/jnr-shisha-hookah-max-22k-caladas-22000#webpage",
                 "name": "JNR Shisha Hookah Max 22K vaper desechable 22000 caladas",
+                "description": "Página de producto JNR con información visible sobre modelo, caladas, formato y características para usuarios adultos en España.",
                 "url": "https://elvapero.es/products/jnr-shisha-hookah-max-22k-caladas-22000",
-                "image": "https://jnrvaper.es/images/products/JNR-Shisha-Hookah-Max-22K-Vaper-Desechable-Cigarrillo-Electronico-22000-Caladas.png"
+                "image": "https://jnrvaper.es/images/products/JNR-Shisha-Hookah-Max-22K-Vaper-Desechable-Cigarrillo-Electronico-22000-Caladas.png",
+                "inLanguage": "es-ES",
+                "isPartOf": {
+                  "@id": "https://jnrvaper.es/#website"
+                },
+                "about": {
+                  "@type": "Brand",
+                  "name": "JNR"
+                }
               }
             }
           ]
@@ -286,9 +434,9 @@
         <ul class="nav-menu">
           <li><a href="/" class="nav-link">Página Principal</a></li>
           <li><a href="https://elvapero.es/collections/jnr-vapes-desechables" class="nav-link">Productos</a></li>
-          <li><a href="https://www.elvapero.es/" class="nav-link">Sobre nosotros</a></li>
-          <li><a href="https://www.elvapero.es/" class="nav-link">Blog</a></li>
-          <li><a href="https://www.elvapero.es/" class="nav-link">Contacto</a></li>
+          <li><a href="https://elvapero.es/" class="nav-link">Sobre nosotros</a></li>
+          <li><a href="https://elvapero.es/" class="nav-link">Blog</a></li>
+          <li><a href="https://elvapero.es/" class="nav-link">Contacto</a></li>
         </ul>
 
         <!-- Mobile Hamburger -->
@@ -617,61 +765,61 @@
 
       <div class="sellers-grid">
         <div class="seller-card">
-          <a href="https://www.elvapero.es">
+          <a href="https://elvapero.es">
             <img src="images/flaovurs/Blue Razz Cherry.jpg" alt="Blue Razz Cherry">
             <p class="seller-name" style="padding: 5px 10px;">Blue Razz Cherry</p>
           </a>
         </div>
         <div class="seller-card">
-          <a href="https://www.elvapero.es">
+          <a href="https://elvapero.es">
             <img src="images/flaovurs/Blue Razz Ice.jpg" alt="Blue Razz Ice">
             <p class="seller-name" style="padding: 5px 10px;">Blue Razz Ice</p>
           </a>
         </div>
         <div class="seller-card">
-          <a href="https://www.elvapero.es">
+          <a href="https://elvapero.es">
             <img src="images/flaovurs/Cherry Cola.jpg" alt="Cherry Cola">
             <p class="seller-name" style="padding: 5px 10px;">Cherry Cola</p>
           </a>
         </div>
         <div class="seller-card">
-          <a href="https://www.elvapero.es">
+          <a href="https://elvapero.es">
             <img src="images/flaovurs/Double Apple.jpg" alt="Double Apple">
             <p class="seller-name" style="padding: 5px 10px;">Double Apple</p>
           </a>
         </div>
         <div class="seller-card">
-          <a href="https://www.elvapero.es">
+          <a href="https://elvapero.es">
             <img src="images/flaovurs/Fresh Strawberry.jpg" alt="Fresh Strawberry">
             <p class="seller-name" style="padding: 5px 10px;">Fresh Strawberry</p>
           </a>
         </div>
         <div class="seller-card">
-          <a href="https://www.elvapero.es">
+          <a href="https://elvapero.es">
             <img src="images/flaovurs/Kiwi Watermelon Ice.jpg" alt="Kiwi Watermelon Ice">
             <p class="seller-name" style="padding: 5px 10px;">Kiwi Watermelon Ice</p>
           </a>
         </div>
         <div class="seller-card">
-          <a href="https://www.elvapero.es">
+          <a href="https://elvapero.es">
             <img src="images/flaovurs/Mixed Berry.jpg" alt="Mixed Berry">
             <p class="seller-name" style="padding: 5px 10px;">Mixed Berry</p>
           </a>
         </div>
         <div class="seller-card">
-          <a href="https://www.elvapero.es">
+          <a href="https://elvapero.es">
             <img src="images/flaovurs/Summer Peaches.jpg" alt="Summer Peaches">
             <p class="seller-name" style="padding: 5px 10px;">Summer Peaches</p>
           </a>
         </div>
         <div class="seller-card">
-          <a href="https://www.elvapero.es">
+          <a href="https://elvapero.es">
             <img src="images/flaovurs/White Peach Razz.jpg" alt="White Peach Razz">
             <p class="seller-name" style="padding: 5px 10px;">White Peach Razz</p>
           </a>
         </div>
         <div class="seller-card">
-          <a href="https://www.elvapero.es">
+          <a href="https://elvapero.es">
             <img src="images/flaovurs/Passion Fruit Kiwi.jpg" alt="Passion Fruit Kiwi">
             <p class="seller-name" style="padding: 5px 10px;">Passion Fruit Kiwi</p>
           </a>
@@ -688,58 +836,52 @@
       <div class="artworks-grid">
         <div class="artwork-card">
           <div class="artwork-image">
-            <p>Experiencia sencilla para revisar modelos JNR.</p>
-            <span style="color: yellow; font-size: 28px;">★★★★★</span>
-          </div>
+              <p>Comparativa sencilla.</p>
+            </div>
           <div class="artwork-info">
-            <h4>Lucía R.</h4>
+            <h4>Información de modelos</h4>
           </div>
         </div>
 
         <div class="artwork-card">
           <div class="artwork-image">
-            <p>La información visible ayuda a comparar modelos antes de comprar.</p>
-            <span style="color: yellow; font-size: 28px;">★★★★★</span>
+            <p>Información de modelos.</p>
           </div>
           <div class="artwork-info">
-            <h4>Carmen M.</h4>
+            <h4>Formatos y caladas</h4>
           </div>
         </div>
 
         <div class="artwork-card">
           <div class="artwork-image">
-            <p>Permite comparar sabores visibles y formatos según el modelo.</p>
-            <span style="color: yellow; font-size: 28px;">★★★★★</span>
+            <p>Formatos y caladas.</p>
           </div>
           <div class="artwork-info">
-            <h4>Sofía G.</h4>
+            <h4>Acceso a fichas</h4>
           </div>
         </div>
         <div class="artwork-card">
           <div class="artwork-image">
-            <p>Proceso sencillo para consultar fichas y modelos disponibles.</p>
-            <span style="color: yellow; font-size: 28px;">★★★★★</span>
+            <p>Acceso a fichas.</p>
           </div>
           <div class="artwork-info">
-            <h4>María P.</h4>
+            <h4>Comparativa sencilla</h4>
           </div>
         </div>
         <div class="artwork-card">
           <div class="artwork-image">
-            <p>Los modelos permiten comparar autonomía aproximada y perfiles de sabor.</p>
-            <span style="color: yellow; font-size: 28px;">★★★★★</span>
+            <p>Comparativa sencilla.</p>
           </div>
           <div class="artwork-info">
-            <h4>Elena S.</h4>
+            <h4>Información de modelos</h4>
           </div>
         </div>
         <div class="artwork-card">
           <div class="artwork-image">
-            <p>La experiencia de compra fue sencilla y el producto llegó correctamente.</p>
-            <span style="color: yellow; font-size: 28px;">★★★★★</span>
+            <p>Información de modelos.</p>
           </div>
           <div class="artwork-info">
-            <h4>Alba J.</h4>
+            <h4>Acceso a fichas</h4>
           </div>
         </div>
       </div>
@@ -995,9 +1137,9 @@
         </div>
         <div class="cont-col">
           <a href="/" class="active">Página Principal</a>
-          <a href="https://www.elvapero.es">Sobre nosotros</a>
-          <a href="https://www.elvapero.es">Contacto</a>
-          <a href="https://www.elvapero.es">Blog</a>
+          <a href="https://elvapero.es">Sobre nosotros</a>
+          <a href="https://elvapero.es">Contacto</a>
+          <a href="https://elvapero.es">Blog</a>
           <a href="#faq">Preguntas frecuentes</a>
         </div>
       </div>
