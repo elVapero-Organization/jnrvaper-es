@@ -16,6 +16,6 @@ for(const [e,x] of rows){const v=x.includes(t)&&(!fam||e.parentNode.id===fam);e.
 secs.forEach(s=>s.hidden=!$('.row:not([hidden])',s));out.textContent=c?c+(c===1?' sabor':' sabores'):'No hay ningún sabor con esa búsqueda. Prueba con otra fruta o borra el filtro.'};
 const set=f=>{fam=f;chips.forEach(k=>k.setAttribute('aria-pressed',k.dataset.f===f));run()};
 chips.forEach(k=>k.onclick=()=>set(k.dataset.f));q.oninput=run;
-const h=()=>{const f=location.hash.slice(1);set(chips.some(k=>k.dataset.f===f)?f:'')};
+const h=()=>{const f=decodeURIComponent(location.hash.slice(1));if(f.startsWith('q=')){q.value=f.slice(2);set('')}else set(chips.some(k=>k.dataset.f===f)?f:'')};
 addEventListener('hashchange',h);h()}
 }
